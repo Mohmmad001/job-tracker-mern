@@ -1,0 +1,10 @@
+.login,
+.register-section,
+.job {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #e0e0e0;
+  height: 100vh;
+}
