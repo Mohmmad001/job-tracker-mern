@@ -1,0 +1,116 @@
+# 💼 Job Tracker
+
+**Keeping job applications organized, because remembering where I applied is apparently a full-time job.**
+
+Job Tracker is a full-stack web application that helps users manage and track their job applications in one place. Instead of keeping everything in spreadsheets or relying on memory, you can organize your applications and update their status whenever something changes.
+
+## ✨ Features
+
+- **User Authentication:** Register and log in securely.
+- **Password Hashing:** User passwords are hashed using bcrypt.
+- **JWT Authentication:** Secure authentication using JSON Web Tokens.
+- **Protected Routes:** Only authenticated users can access protected resources.
+- **Personal Job Applications:** Each user can manage their own applications.
+- **Create Applications:** Add a new job with its company and position.
+- **View Applications:** Display your saved job applications.
+- **Edit Applications:** Update job details and application status.
+- **Delete Applications:** Remove applications you no longer need.
+- **Application Status:** Track each application using:
+  - 🟡 Pending
+  - 🟢 Accepted
+  - 🔴 Declined
+- **Reusable React Components:** Dynamic forms and reusable UI components.
+
+## 🛠️ Tech Stack
+
+| Frontend | Backend | Database |
+|---|---|---|
+| React | Node.js | MongoDB |
+| React Router | Express.js | Mongoose |
+| CSS | JWT | |
+| JavaScript | bcrypt | |
+
+## 📂 Project Structure
+
+```text
+job-tracker-mern/
+├── frontend/
+│   ├── src/
+│   └── ...
+│
+├── backend/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   └── ...
+│
+└── README.md
+```
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Mohmmad001/job-tracker-mern.git
+cd job-tracker-mern
+```
+
+### 2. Set up the backend
+
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file in the backend directory and add your environment variables:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+```
+
+Start the backend:
+
+```bash
+npm start
+```
+
+### 3. Set up the frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+> Make sure your environment variable names and npm scripts match your actual backend and frontend configuration.
+
+## 📸 Screenshots
+
+<img width="1912" height="911" alt="image" src="https://github.com/user-attachments/assets/43045396-0b5c-4aad-be6a-aed016e2cc8a" />
+
+
+## 🔮 Future Improvements
+
+- Search and filter job applications.
+- Dashboard with application statistics.
+- More detailed job information.
+- Improved responsive design.
+- Additional application tracking features.
+
+## 👨‍💻 Author
+
+**Mohammad Naser**
+
+GitHub: [@Mohmmad001](https://github.com/Mohmmad001)
+
+---
+
+*If you find a bug, congratulations! You've discovered a new feature I haven't implemented yet. 🐛*
