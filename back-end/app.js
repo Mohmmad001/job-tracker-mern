@@ -6,26 +6,47 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 const MONGO_URI1 = process.env.MONGO_URI1;
 
+// Database connection
 const userConnect = require("./connect/user");
 
+// Routes
 const JobRouter = require("./routes/jobs");
 const LoginRouter = require("./routes/login");
 
+// Middleware
 const auth = require("./middleware/auth");
 const login = require("./middleware/login");
 
+// Security packages
+const helmet = require("helmet");
+const xss = require("xss-clean");
+const rateLimit = require("express-rate-limit");
 const cors = require("cors");
 
-// Middlewares
+// General middleware
 app.use(express.json());
-app.use(cors());
 app.use(express.urlencoded({ extended: true }));
+app.use(cors());
+
+// Security middleware
+app.set("trust proxy", 1);
+
+app.use(helmet());
+app.use(xss());
+
+app.use(
+  rateLimit({
+    windowMs: 15 * 60 * 1000, // 15 minutes
+    max: 100, // Maximum 100 requests per window
+    message: "Too many requests, please try again later.",
+  }),
+);
 
 // Initialize routes
 app.use("/api/jobs", JobRouter);
 app.use("/", LoginRouter);
 
-// error middleware
+// Error handling middleware
 app.use(auth.notFound);
 app.use(login.errorHandler);
 
