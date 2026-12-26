@@ -4,7 +4,7 @@
 
 Job Tracker is a full-stack web application that helps users manage and track their job applications in one place. Instead of keeping everything in spreadsheets or relying on memory, you can organize your applications and update their status whenever something changes.
 
-watch live demo here: https://trackmyapply.netlify.app/mahdi/job 
+watch live demo here: https://trackmyapply.netlify.app
 
 ## ✨ Features
 
