@@ -44,8 +44,8 @@
 }
 
 .date {
-  color: purple;
-  background-color: plum;
+  color: var(--accent);
+  background-color: #e8e4ff;
   width: max-content;
   position: absolute;
   top: 0px;
@@ -85,7 +85,7 @@
 }
 
 .status {
-  color: purple;
+  color: var(--accent);
   font-size: 22px;
   padding-right: 10px;
 }
