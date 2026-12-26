@@ -1,10 +1,12 @@
-# 💼 Job Tracker
+# 💼 TrackMyApply
 
 **Keeping job applications organized, because remembering where I applied is apparently a full-time job.**
 
-Job Tracker is a full-stack web application that helps users manage and track their job applications in one place. Instead of keeping everything in spreadsheets or relying on memory, you can organize your applications and update their status whenever something changes.
+TrackMyApply is a full-stack web application that helps users manage and track their job applications in one place. Instead of keeping everything in spreadsheets or relying on memory, users can organize their applications and update their status whenever something changes.
 
-watch live demo here: https://trackmyapply.netlify.app
+🔗 **Live Demo:** https://trackmyapply.netlify.app/
+
+📘 **API Documentation:** https://job-tracker-mern-u1ay.onrender.com/api-docs/
 
 ## ✨ Features
 
@@ -14,13 +16,14 @@ watch live demo here: https://trackmyapply.netlify.app
 - **Protected Routes:** Only authenticated users can access protected resources.
 - **Personal Job Applications:** Each user can manage their own applications.
 - **Create Applications:** Add a new job with its company and position.
-- **View Applications:** Display your saved job applications.
+- **View Applications:** Display saved job applications.
 - **Edit Applications:** Update job details and application status.
 - **Delete Applications:** Remove applications you no longer need.
 - **Application Status:** Track each application using:
   - 🟡 Pending
   - 🟢 Accepted
   - 🔴 Declined
+- **API Documentation:** Explore and test backend endpoints using Swagger UI.
 - **Reusable React Components:** Dynamic forms and reusable UI components.
 
 ## 🛠️ Tech Stack
@@ -31,6 +34,25 @@ watch live demo here: https://trackmyapply.netlify.app
 | React Router | Express.js | Mongoose |
 | CSS | JWT | |
 | JavaScript | bcrypt | |
+| | Swagger UI | |
+
+## 📘 API Documentation
+
+TrackMyApply provides interactive API documentation using **Swagger UI**.
+
+You can access the documentation here:
+
+https://job-tracker-mern-u1ay.onrender.com/api-docs/
+
+The documentation allows developers to:
+
+- Explore available API endpoints.
+- View HTTP methods and request parameters.
+- See example request bodies and responses.
+- Understand JWT authentication requirements.
+- Test API requests directly through Swagger UI.
+
+To test protected endpoints, register or log in to obtain a JWT token, then use the **Authorize** button in Swagger UI to authenticate your requests.
 
 ## 📂 Project Structure
 
@@ -45,6 +67,7 @@ job-tracker-mern/
 │   ├── model/
 │   ├── routes/
 │   ├── middleware/
+│   ├── swagger.js
 │   └── ...
 │
 └── README.md
@@ -81,6 +104,14 @@ Start the backend:
 npm start
 ```
 
+The backend will run at:
+
+`http://localhost:5000`
+
+Access the local API documentation at:
+
+`http://localhost:5000/api-docs`
+
 ### 3. Set up the frontend
 
 Open another terminal:
@@ -97,9 +128,7 @@ Open the local URL provided by Vite in your browser.
 
 ## 📸 Screenshots
 
-<img width="1906" height="925" alt="image" src="https://github.com/user-attachments/assets/eddf545c-4faf-4abe-9770-e27c63ab47ac" />
-
-
+<img width="1906" height="925" alt="TrackMyApply screenshot" src="https://github.com/user-attachments/assets/eddf545c-4faf-4abe-9770-e27c63ab47ac" />
 
 ## 🔮 Future Improvements
 
