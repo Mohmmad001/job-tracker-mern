@@ -1,0 +1,52 @@
+/* responsive: imported after App so it wins */
+body {
+  min-height: 100vh;
+}
+
+form {
+  width: min(500px, 100%);
+  padding: 16px 0;
+}
+
+form input,
+form select {
+  height: 34px;
+  padding: 0 8px;
+}
+
+.intro-content {
+  flex-wrap: wrap;
+  gap: 40px;
+  padding-top: 100px;
+}
+
+.intro-content .first-section .descreption {
+  width: min(500px, 100%);
+}
+
+.second-section img {
+  width: min(500px, 100%);
+  height: auto;
+}
+
+.job {
+  height: auto;
+  min-height: 100vh;
+  justify-content: flex-start;
+  gap: 40px;
+  padding-top: 100px;
+}
+
+.job-list {
+  height: auto;
+  justify-content: center;
+}
+
+.card {
+  width: min(335px, 100%);
+  height: auto;
+  min-height: 145px;
+  padding: 32px 15px 12px;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
