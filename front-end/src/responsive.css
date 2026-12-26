@@ -50,3 +50,5 @@ form select {
   gap: 8px;
   overflow-wrap: anywhere;
 }
+
+button:hover { cursor: pointer; filter: brightness(1.2); }
