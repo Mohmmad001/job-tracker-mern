@@ -28,7 +28,7 @@ export default function Register() {
             </Link>
           </p>
         }
-        action="http://localhost:5000/register"
+        action="https://job-tracker-mern-u1ay.onrender.com/register"
         method="POST"
         states={{
           username: {
