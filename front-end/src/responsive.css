@@ -51,4 +51,21 @@ form select {
   overflow-wrap: anywhere;
 }
 
+/* long company names wrap inside the card */
+.company {
+  width: fit-content;
+  max-width: 100%;
+}
+
+/* keep the navbar full width on the home page */
+.intro {
+  position: static;
+}
+
+/* home page: two columns in the center, stacked only on small screens */
+.intro-content { min-height: calc(100vh - 40px); align-content: center; justify-content: center; gap: 40px 80px; }
+.intro-content .first-section, .second-section { flex: 0 1 500px; }
+.second-section img { width: 100%; }
+
+/* show that buttons are clickable */
 button:hover { cursor: pointer; filter: brightness(1.2); }
