@@ -46,7 +46,7 @@ const checkRegister = wrapper(async (req, res, next) => {
 
 // Error handler
 const errorHandler = (err = "can not found route", req, res, next) => {
-  return res.status(500).json({ msg: err });
+  return res.status(500).json({ msg: err.message || err });
 };
 
 module.exports = { CheckUser, errorHandler, checkRegister };
