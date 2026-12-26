@@ -21,7 +21,7 @@ export default function Login() {
         footer={
           <p>
             Don't have an account?{" "}
-            <Link to="/register" style={{ color: "purple" }}>
+            <Link to="/register" style={{ color: "var(--accent)" }}>
               Register here
             </Link>
           </p>
