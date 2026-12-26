@@ -1,7 +1,10 @@
+
 require("dotenv").config();
 
 const express = require("express");
 const app = express();
+
+const { swaggerUi, swaggerSpec } = require("./swagger");
 
 const PORT = process.env.PORT || 5000;
 const MONGO_URI1 = process.env.MONGO_URI1;
@@ -19,7 +22,6 @@ const login = require("./middleware/login");
 
 // Security packages
 const helmet = require("helmet");
-
 const rateLimit = require("express-rate-limit");
 const cors = require("cors");
 
@@ -33,7 +35,6 @@ app.set("trust proxy", 1);
 
 app.use(helmet());
 
-
 app.use(
   rateLimit({
     windowMs: 15 * 60 * 1000, // 15 minutes
@@ -41,6 +42,9 @@ app.use(
     message: "Too many requests, please try again later.",
   }),
 );
+
+// Swagger documentation
+app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 // Initialize routes
 app.use("/api/jobs", JobRouter);
