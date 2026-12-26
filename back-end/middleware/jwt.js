@@ -4,7 +4,7 @@ const checkToken = (req, res, next) => {
   const token = req.headers.authorization;
 
   if (!token || !token.startsWith("Bearer")) {
-    return res.status(200).json("You have to login or register");
+    return res.status(401).json({ msg: "You have to login or register" });
   }
 
   Realtoken = token.split(" ")[1];
@@ -14,7 +14,7 @@ const checkToken = (req, res, next) => {
     req.user = { userID: decode.id };
     next();
   } catch (err) {
-    next("You have to logoin or register");
+    res.status(401).json({ msg: "You have to login or register" });
   }
 };
 
