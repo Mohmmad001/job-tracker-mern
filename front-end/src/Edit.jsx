@@ -12,7 +12,7 @@ export default function Edit() {
 
   useEffect(() => {
     async function getData() {
-      const resp = await fetch(`http://localhost:5000/api/jobs/${id}`, {
+      const resp = await fetch(`https://job-tracker-mern-u1ay.onrender.com/api/jobs/${id}`, {
         method: "GET",
         headers: {
           Authorization: localStorage.getItem("token"),
@@ -32,7 +32,7 @@ export default function Edit() {
     <div className="edit-sec">
       <NavBar />
       <Form
-        action={`http://localhost:5000/api/jobs/${id}`}
+        action={`https://job-tracker-mern-u1ay.onrender.com/api/jobs/${id}`}
         method="PATCH"
         inputs={[
           { label: "company", type: "text" },
