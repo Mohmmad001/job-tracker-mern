@@ -1,4 +1,5 @@
 import "./NavBar.css";
+// Added: MH logo next to the app name
 import logo from "./assets/logo.png";
 import { useNavigate, useParams } from "react-router-dom";
 
@@ -25,7 +26,7 @@ export default function NavBar() {
       <div className="brand">
         <img src={logo} alt="MH logo" />
         <div className="title">
-          Jobs <span>App</span>
+          Apply<span>Tracker</span>
         </div>
       </div>
       {logout}
