@@ -7,15 +7,15 @@ export default function IntroContent() {
     <div className="intro-content">
       <div className="first-section">
         <div className="title">
-          Jobs<span>App</span>
+          Apply<span>Tracker</span>
         </div>
         <div className="descreption">
-          JobApp is a simple and efficient platform designed to help you manage
+          ApplyTracker is a simple and efficient platform designed to help you manage
           your job search in one place. Keep track of your job applications,
           organize interview details, monitor application statuses, and stay
           updated on your progress throughout the hiring process. <br />
           <br /> Whether you are applying to multiple positions or preparing for
-          upcoming interviews, JobApp helps you stay organized and focused on
+          upcoming interviews, ApplyTracker helps you stay organized and focused on
           your career goals.
         </div>
 
