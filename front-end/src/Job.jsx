@@ -3,12 +3,13 @@ import NavBar from "./NavBar.jsx";
 import Form from "./Form.jsx";
 import { Link } from "react-router-dom";
 import { useState, useEffect } from "react";
-import { useParams } from "react-router-dom";
+import { useParams, useNavigate } from "react-router-dom";
 
 export default function Job() {
   const [company, setCompany] = useState("");
   const [position, setposition] = useState("");
   const { username } = useParams();
+  const navigate = useNavigate();
 
   const [list, setList] = useState([]);
 
@@ -26,6 +27,7 @@ export default function Job() {
 
     console.log(res.status);
     console.log(await res.text());
+    if (res.status === 401) navigate("/login");
     if (res.ok) {
       setList((prev) => prev.filter((job) => job._id !== id));
     }
@@ -71,12 +73,15 @@ export default function Job() {
         },
       });
 
+      if (res.status === 401) return navigate("/login");
+      if (!res.ok) return;
+
       const data = await res.json();
       setList(data);
     }
 
     getJobs();
-  }, []);
+  }, [navigate]);
 
   return (
     <div className="job">
