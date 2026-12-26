@@ -1,4 +1,5 @@
 import "./NavBar.css";
+import logo from "./assets/logo.png";
 import { useNavigate, useParams } from "react-router-dom";
 
 export default function NavBar() {
@@ -21,8 +22,11 @@ export default function NavBar() {
 
   return (
     <div className="nav-bar">
-      <div className="title">
-        Jobs <span>App</span>
+      <div className="brand">
+        <img src={logo} alt="MH logo" />
+        <div className="title">
+          Jobs <span>App</span>
+        </div>
       </div>
       {logout}
     </div>
