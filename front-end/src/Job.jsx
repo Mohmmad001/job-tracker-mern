@@ -89,7 +89,7 @@ export default function Job() {
           { label: "position", name: "position", type: "text" },
         ]}
         button={{ name: "Submit", type: "submit" }}
-        action="http://localhost:5000/api/jobs/"
+        action="https://job-tracker-mern-u1ay.onrender.com/api/jobs/"
         method="POST"
         states={{
           company: { state: company, setState: setCompany },
