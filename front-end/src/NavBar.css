@@ -15,12 +15,12 @@
 }
 
 .nav-bar .title span {
-  color: purple;
+  color: var(--accent);
 }
 
 .nav-bar button {
   color: white;
-  background-color: purple;
+  background-color: var(--accent);
   border: none;
   width: 101px;
   height: 35px;
@@ -37,4 +37,42 @@
 
 .greet-user {
   font-size: 24px;
+}
+
+/* dark bar, same as my portfolio */
+.nav-bar {
+  left: 0;
+  height: 80px;
+  padding: 0 40px;
+  background-color: var(--dark);
+  color: white;
+  border-bottom: 3px solid;
+  border-image: var(--gradient) 1;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand img {
+  width: 56px;
+  height: auto;
+}
+
+.nav-bar .title span {
+  color: #b46bff;
+}
+
+.greet-user {
+  font-size: 18px;
+}
+
+@media (max-width: 600px) {
+  .nav-bar { padding: 0 14px; }
+  .nav-bar .title { font-size: 20px; }
+  .brand img { width: 40px; }
+  .greet-user { display: none; }
+  .nav-bar button { width: 80px; margin-left: 0; }
 }
