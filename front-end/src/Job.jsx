@@ -17,7 +17,7 @@ export default function Job() {
   }
 
   async function Delete(id) {
-    const res = await fetch(`http://localhost:5000/api/jobs/${id}`, {
+    const res = await fetch(`https://job-tracker-mern-u1ay.onrender.com/api/jobs/${id}`, {
       method: "DELETE",
       headers: {
         Authorization: localStorage.getItem("token"),
@@ -64,7 +64,7 @@ export default function Job() {
 
   useEffect(() => {
     async function getJobs() {
-      const res = await fetch("http://localhost:5000/api/jobs", {
+      const res = await fetch("https://job-tracker-mern-u1ay.onrender.com/api/jobs", {
         method: "GET",
         headers: {
           Authorization: localStorage.getItem("token"),
