@@ -1,5 +1,11 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
 
+:root {
+  --dark: #080814;
+  --accent: #6c4cf1;
+  --gradient: linear-gradient(to right, #5b6cff, #b46bff);
+}
+
 * {
   margin: 0;
   padding: 0;
