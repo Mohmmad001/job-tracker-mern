@@ -23,7 +23,7 @@ export default function Register() {
         footer={
           <p>
             Already have an account?
-            <Link to="/login" style={{ color: "purple" }}>
+            <Link to="/login" style={{ color: "var(--accent)" }}>
               Sign in here
             </Link>
           </p>
