@@ -97,7 +97,8 @@ Open the local URL provided by Vite in your browser.
 
 ## 📸 Screenshots
 
-<img width="1912" height="911" alt="image" src="https://github.com/user-attachments/assets/43045396-0b5c-4aad-be6a-aed016e2cc8a" />
+<img width="1906" height="925" alt="image" src="https://github.com/user-attachments/assets/eddf545c-4faf-4abe-9770-e27c63ab47ac" />
+
 
 
 ## 🔮 Future Improvements
