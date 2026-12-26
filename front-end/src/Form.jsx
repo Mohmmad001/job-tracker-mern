@@ -50,7 +50,10 @@ export default function Form(props) {
           navigate(props.navTo);
         }
       } else {
-        localStorage.clear();
+        if (res.status === 401) {
+          localStorage.removeItem("token");
+          navigate("/login");
+        }
         setError(data.msg);
       }
     } catch (error) {
