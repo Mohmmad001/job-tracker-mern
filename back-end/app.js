@@ -19,7 +19,7 @@ const login = require("./middleware/login");
 
 // Security packages
 const helmet = require("helmet");
-const xss = require("xss-clean");
+
 const rateLimit = require("express-rate-limit");
 const cors = require("cors");
 
@@ -32,7 +32,7 @@ app.use(cors());
 app.set("trust proxy", 1);
 
 app.use(helmet());
-app.use(xss());
+
 
 app.use(
   rateLimit({
