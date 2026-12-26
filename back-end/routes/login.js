@@ -24,20 +24,33 @@ const auth = require("../middleware/login");
  *           schema:
  *             type: object
  *             required:
- *               - email
+ *               - username
  *               - password
  *             properties:
- *               email:
+ *               username:
  *                 type: string
- *                 example: user@example.com
+ *                 example: mohammad
  *               password:
  *                 type: string
  *                 example: password123
  *     responses:
  *       200:
- *         description: Login successful
+ *         description: Login successful. Returns a JWT token.
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: object
+ *               properties:
+ *                 msg:
+ *                   type: string
+ *                   example: user Logged in
+ *                 token:
+ *                   type: string
+ *                   example: your_jwt_token
+ *       400:
+ *         description: Missing required fields
  *       401:
- *         description: Invalid credentials
+ *         description: Incorrect username or password
  */
 Router.post("/login", auth.CheckUser, loginController.Login);
 
@@ -53,18 +66,38 @@ Router.post("/login", auth.CheckUser, loginController.Login);
  *         application/json:
  *           schema:
  *             type: object
+ *             required:
+ *               - username
+ *               - email
+ *               - password
  *             properties:
+ *               username:
+ *                 type: string
+ *                 example: mohammad
  *               email:
  *                 type: string
- *                 example: user@example.com
+ *                 example: mohammad@example.com
  *               password:
  *                 type: string
  *                 example: password123
  *     responses:
- *       201:
- *         description: Account created successfully
+ *       200:
+ *         description: Account created successfully. Returns a JWT token.
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: object
+ *               properties:
+ *                 msg:
+ *                   type: string
+ *                   example: user Created
+ *                 token:
+ *                   type: string
+ *                   example: your_jwt_token
  *       400:
- *         description: Invalid registration data
+ *         description: Missing required fields
+ *       409:
+ *         description: Username or email already exists
  */
 Router.post("/register", auth.checkRegister, loginController.Register);
 
