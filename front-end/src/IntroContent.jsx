@@ -1,6 +1,6 @@
 import "./IntroContent.css";
 import jobHunt from "./assets/jobhunt.png";
-import { Link } from "react-router";
+import { Link } from "react-router-dom";
 
 export default function IntroContent() {
   return (
