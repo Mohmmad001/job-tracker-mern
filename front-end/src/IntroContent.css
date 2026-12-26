@@ -23,11 +23,11 @@
 }
 
 .intro-content .first-section span {
-  color: purple;
+  color: var(--accent);
 }
 
 .intro-content .first-section button {
-  background-color: purple;
+  background-color: var(--accent);
   color: white;
   border: none;
   width: 90px;
