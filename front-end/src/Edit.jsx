@@ -1,7 +1,7 @@
 import "./Edit.css";
 import NavBar from "./NavBar";
 import Form from "./Form";
-import { useParams } from "react-router-dom";
+import { useParams, useNavigate } from "react-router-dom";
 import { useState, useEffect } from "react";
 
 export default function Edit() {
@@ -9,6 +9,7 @@ export default function Edit() {
   const [position, setPosition] = useState("");
   const [status, setStatus] = useState("");
   const { id, username } = useParams();
+  const navigate = useNavigate();
 
   useEffect(() => {
     async function getData() {
@@ -19,6 +20,9 @@ export default function Edit() {
         },
       });
 
+      if (resp.status === 401) return navigate("/login");
+      if (!resp.ok) return;
+
       const data = await resp.json();
       setCompany(data.company);
       setPosition(data.position);
@@ -26,7 +30,7 @@ export default function Edit() {
     }
 
     getData();
-  }, [id]);
+  }, [id, navigate]);
 
   return (
     <div className="edit-sec">
