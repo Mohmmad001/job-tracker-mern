@@ -36,13 +36,13 @@ watch live demo here: https://trackmyapply.netlify.app
 
 ```text
 job-tracker-mern/
-├── frontend/
+├── front-end/
 │   ├── src/
 │   └── ...
 │
-├── backend/
-│   ├── controllers/
-│   ├── models/
+├── back-end/
+│   ├── controller/
+│   ├── model/
 │   ├── routes/
 │   ├── middleware/
 │   └── ...
@@ -62,7 +62,7 @@ cd job-tracker-mern
 ### 2. Set up the backend
 
 ```bash
-cd backend
+cd back-end
 npm install
 ```
 
@@ -70,8 +70,9 @@ Create a `.env` file in the backend directory and add your environment variables
 
 ```env
 PORT=5000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
+MONGO_URI1=your_mongodb_connection_string
+JWT_SECERET=your_secret_key
+JWT_LIFETIME=30d
 ```
 
 Start the backend:
@@ -85,7 +86,7 @@ npm start
 Open another terminal:
 
 ```bash
-cd frontend
+cd front-end
 npm install
 npm run dev
 ```
